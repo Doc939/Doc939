@@ -7,7 +7,7 @@ Right now I'm focusing on contributing to open source projects: docs, tests and 
 
 ## Projects
 - **[PayoutRadar](https://github.com/Doc939/PayoutRadar)** – compares prop trading firms and scores how reliably they pay out. [Live](https://payout-radar.vercel.app)
-- **[YouTube Shorts Transcript Puller](https://github.com/Doc939/youtube-shorts-transcript-puller)** – paste a Shorts link, get the transcript. [Live](https://youtube-shorts-transcript-puller.vercel.app)
+- **[Shorts Transcript Puller](https://github.com/Doc939/youtube-shorts-transcript-puller)** – Chrome extension: transcripts for YouTube Shorts and videos in one click, with language switch, copy and TXT export. [Chrome Web Store](https://chromewebstore.google.com/detail/shorts-transcript-puller/dfnjdkemndhapofljjlpokbacgdgljla)
 
 ## Currently contributing to
 _Coming soon._
