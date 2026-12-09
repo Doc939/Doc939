@@ -8,7 +8,7 @@ Right now I'm focusing on contributing to open source projects: docs, tests and 
 ## Projects
 - **[PayoutRadar](https://github.com/Doc939/PayoutRadar)** – compares prop trading firms and scores how reliably they pay out. [Live](https://payout-radar.vercel.app)
 - **[Shorts Transcript Puller](https://github.com/Doc939/youtube-shorts-transcript-puller)** – Chrome extension: transcripts for YouTube Shorts and videos in one click, with language switch, copy and TXT export. [Chrome Web Store](https://chromewebstore.google.com/detail/shorts-transcript-puller/dfnjdkemndhapofljjlpokbacgdgljla)
-- **[Account Tracker](https://github.com/Doc939/account-tracker)** – rates prop firm accounts with a Monte-Carlo simulation and tracks your own accounts. Static PWA, data stays in the browser.
+- **[Account Tracker](https://github.com/Doc939/account-tracker)** – rates prop firm accounts with a Monte-Carlo simulation and tracks your own accounts. Static PWA, data stays in the browser. [Live](https://account-tracker-navy.vercel.app)
 - **[zusammen.](https://github.com/Doc939/budget-tracker)** – shared household budget with bills, instalments, settle-up and savings goals. Next.js + Supabase, in daily use.
 
 ## Currently contributing to
